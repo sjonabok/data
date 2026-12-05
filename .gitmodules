@@ -1,0 +1,250 @@
+[submodule "anon1596ms"]
+	path = anon1596ms
+	url = https://github.com/sjonabok/data-anon1596ms.git
+	branch = main
+	ignore = untracked
+[submodule "arnold1825"]
+	path = arnold1825
+	url = https://github.com/sjonabok/data-arnold1825.git
+	branch = main
+	ignore = untracked
+[submodule "bassee1599"]
+	path = bassee1599
+	url = https://github.com/sjonabok/data-bassee1599.git
+	branch = main
+	ignore = untracked
+[submodule "beatus1601"]
+	path = beatus1601
+	url = https://github.com/sjonabok/data-beatus1601.git
+	branch = main
+	ignore = untracked
+[submodule "belin1515"]
+	path = belin1515
+	url = https://github.com/sjonabok/data-belin1515.git
+	branch = main
+	ignore = untracked
+[submodule "clark-embroidery-folio"]
+	path = clark-embroidery-folio
+	url = https://github.com/sjonabok/data-clark-embroidery-folio.git
+	branch = main
+	ignore = untracked
+[submodule "egenolff1535"]
+	path = egenolff1535
+	url = https://github.com/sjonabok/data-egenolff1535.git
+	branch = main
+	ignore = untracked
+[submodule "froelich1759"]
+	path = froelich1759
+	url = https://github.com/sjonabok/data-froelich1759.git
+	branch = main
+	ignore = untracked
+[submodule "fuerst1660"]
+	path = fuerst1660
+	url = https://github.com/sjonabok/data-fuerst1660.git
+	branch = main
+	ignore = untracked
+[submodule "gulfferich1553"]
+	path = gulfferich1553
+	url = https://github.com/sjonabok/data-gulfferich1553.git
+	branch = main
+	ignore = untracked
+[submodule "han1562"]
+	path = han1562
+	url = https://github.com/sjonabok/data-han1562.git
+	branch = main
+	ignore = untracked
+[submodule "herman1625"]
+	path = herman1625
+	url = https://github.com/sjonabok/data-herman1625.git
+	branch = main
+	ignore = untracked
+[submodule "jobin1586"]
+	path = jobin1586
+	url = https://github.com/sjonabok/data-jobin1586.git
+	branch = main
+	ignore = untracked
+[submodule "jobin1600"]
+	path = jobin1600
+	url = https://github.com/sjonabok/data-jobin1600.git
+	branch = main
+	ignore = untracked
+[submodule "latomus1607"]
+	path = latomus1607
+	url = https://github.com/sjonabok/data-latomus1607.git
+	branch = main
+	ignore = untracked
+[submodule "latomus1608"]
+	path = latomus1608
+	url = https://github.com/sjonabok/data-latomus1608.git
+	branch = main
+	ignore = untracked
+[submodule "latomus1609"]
+	path = latomus1609
+	url = https://github.com/sjonabok/data-latomus1609.git
+	branch = main
+	ignore = untracked
+[submodule "latomus1617"]
+	path = latomus1617
+	url = https://github.com/sjonabok/data-latomus1617.git
+	branch = main
+	ignore = untracked
+[submodule "latomus1622"]
+	path = latomus1622
+	url = https://github.com/sjonabok/data-latomus1622.git
+	branch = main
+	ignore = untracked
+[submodule "lemaistre1565"]
+	path = lemaistre1565
+	url = https://github.com/sjonabok/data-lemaistre1565.git
+	branch = main
+	ignore = untracked
+[submodule "martin1599"]
+	path = martin1599
+	url = https://github.com/sjonabok/data-martin1599.git
+	branch = main
+	ignore = untracked
+[submodule "natmus453"]
+	path = natmus453
+	url = https://github.com/sjonabok/data-natmus453.git
+	branch = main
+	ignore = untracked
+[submodule "quentel1529"]
+	path = quentel1529
+	url = https://github.com/sjonabok/data-quentel1529.git
+	branch = main
+	ignore = untracked
+[submodule "quentel1532"]
+	path = quentel1532
+	url = https://github.com/sjonabok/data-quentel1532.git
+	branch = main
+	ignore = untracked
+[submodule "quentel1544-lotz16b"]
+	path = quentel1544-lotz16b
+	url = https://github.com/sjonabok/data-quentel1544-lotz16b.git
+	branch = main
+	ignore = untracked
+[submodule "quentel1544-lotz17"]
+	path = quentel1544-lotz17
+	url = https://github.com/sjonabok/data-quentel1544-lotz17.git
+	branch = main
+	ignore = untracked
+[submodule "quinty1527"]
+	path = quinty1527
+	url = https://github.com/sjonabok/data-quinty1527.git
+	branch = main
+	ignore = untracked
+[submodule "saintelucie1533"]
+	path = saintelucie1533
+	url = https://github.com/sjonabok/data-saintelucie1533.git
+	branch = main
+	ignore = untracked
+[submodule "schoensperger1524"]
+	path = schoensperger1524
+	url = https://github.com/sjonabok/data-schoensperger1524.git
+	branch = main
+	ignore = untracked
+[submodule "schoensperger1529"]
+	path = schoensperger1529
+	url = https://github.com/sjonabok/data-schoensperger1529.git
+	branch = main
+	ignore = untracked
+[submodule "sib1597"]
+	path = sib1597
+	url = https://github.com/sjonabok/data-sib1597.git
+	branch = main
+	ignore = untracked
+[submodule "sib1604"]
+	path = sib1604
+	url = https://github.com/sjonabok/data-sib1604.git
+	branch = main
+	ignore = untracked
+[submodule "steyner1534"]
+	path = steyner1534
+	url = https://github.com/sjonabok/data-steyner1534.git
+	branch = main
+	ignore = untracked
+[submodule "tagliente1530"]
+	path = tagliente1530
+	url = https://github.com/sjonabok/data-tagliente1530.git
+	branch = main
+	ignore = untracked
+[submodule "thjms1105"]
+	path = thjms1105
+	url = https://github.com/sjonabok/data-thjms1105.git
+	branch = main
+	ignore = untracked
+[submodule "thjms1960-60"]
+	path = thjms1960-60
+	url = https://github.com/sjonabok/data-thjms1960-60.git
+	branch = main
+	ignore = untracked
+[submodule "thjms1985-235"]
+	path = thjms1985-235
+	url = https://github.com/sjonabok/data-thjms1985-235.git
+	branch = main
+	ignore = untracked
+[submodule "thjms1997-123"]
+	path = thjms1997-123
+	url = https://github.com/sjonabok/data-thjms1997-123.git
+	branch = main
+	ignore = untracked
+[submodule "thjms2007-45"]
+	path = thjms2007-45
+	url = https://github.com/sjonabok/data-thjms2007-45.git
+	branch = main
+	ignore = untracked
+[submodule "thjms2008-14"]
+	path = thjms2008-14
+	url = https://github.com/sjonabok/data-thjms2008-14.git
+	branch = main
+	ignore = untracked
+[submodule "thjms5898"]
+	path = thjms5898
+	url = https://github.com/sjonabok/data-thjms5898.git
+	branch = main
+	ignore = untracked
+[submodule "thjms6950"]
+	path = thjms6950
+	url = https://github.com/sjonabok/data-thjms6950.git
+	branch = main
+	ignore = untracked
+[submodule "thjmsth-116"]
+	path = thjmsth-116
+	url = https://github.com/sjonabok/data-thjmsth-116.git
+	branch = main
+	ignore = untracked
+[submodule "troveon1545"]
+	path = troveon1545
+	url = https://github.com/sjonabok/data-troveon1545.git
+	branch = main
+	ignore = untracked
+[submodule "vinciolo1587"]
+	path = vinciolo1587
+	url = https://github.com/sjonabok/data-vinciolo1587.git
+	branch = main
+	ignore = untracked
+[submodule "vinciolo1588"]
+	path = vinciolo1588
+	url = https://github.com/sjonabok/data-vinciolo1588.git
+	branch = main
+	ignore = untracked
+[submodule "vinciolo1589"]
+	path = vinciolo1589
+	url = https://github.com/sjonabok/data-vinciolo1589.git
+	branch = main
+	ignore = untracked
+[submodule "vinciolo1591"]
+	path = vinciolo1591
+	url = https://github.com/sjonabok/data-vinciolo1591.git
+	branch = main
+	ignore = untracked
+[submodule "vinciolo1603"]
+	path = vinciolo1603
+	url = https://github.com/sjonabok/data-vinciolo1603.git
+	branch = main
+	ignore = untracked
+[submodule "vorsterman1527"]
+	path = vorsterman1527
+	url = https://github.com/sjonabok/data-vorsterman1527.git
+	branch = main
+	ignore = untracked
